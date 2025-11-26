@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="tab_current_weather">Сейчас</string>
+    <string name="tab_one_day_weather">Сегодня</string>
+    <string name="tab_three_days_weather">Прогноз на три дня</string>
+    <string name="city">город</string>
+    <string name="temperature">температура</string>
+    <string name="feelslike">ощущается как</string>
+    <string name="failed_load">Ошибка загрузки</string>
+    <string name="update">Обновить</string>
+    <string name="error_load_weather">Ошибка при загрузке данных</string>
+    <string name="date">дата</string>
+</resources>
